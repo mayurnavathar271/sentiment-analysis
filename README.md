@@ -1,5 +1,9 @@
 # Sentiment Analysis of Movie Reviews using Machine Learning
 
+## 🚀 Live Demo
+
+https://sentiment-analysis-hb4azcehwubc8ftc2durw2.streamlit.app/
+
 ## Project Overview
 This project builds a complete Natural Language Processing (NLP) pipeline to classify movie reviews as positive or negative. It uses multiple machine learning models, compares their performance, and provides both a command-line prediction interface and a Streamlit web application for interactive use.
 
